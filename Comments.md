@@ -1,5 +1,3 @@
-# Definition
-
 Ordinary comments are the same as in C++.
 
 `// comment`
