@@ -1,4 +1,4 @@
-# Enums
+# Definition
 
 All enums are 4 bytes in size.
 
