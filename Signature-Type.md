@@ -1,5 +1,3 @@
-# Signature
-
 A type that specifies the signature of a function, etc. Used in conjunction with function definitions and function pointer definitions.
 
 **How to write**
