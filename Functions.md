@@ -20,7 +20,7 @@ A definition of a return type, a function name, and an argument list is consider
 
 `}`
 
-Function definitions can also be written using
+Function definitions can also be written using [Signature Types](http://www.elecbyte.com/mugendocs-11b1/mugen.html)
 
 `$int(int) f(x)`
 
