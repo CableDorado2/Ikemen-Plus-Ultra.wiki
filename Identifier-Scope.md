@@ -1,5 +1,3 @@
-# Definition
-
 Global variables and member variables cannot be accessed as they are within a function.
 
 `int a = 1;`
