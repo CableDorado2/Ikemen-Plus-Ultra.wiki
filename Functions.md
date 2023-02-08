@@ -1,5 +1,3 @@
-# Definition
-
 A definition of a return type, a function name, and an argument list is considered a function definition. Only basic data types, enumeration types, reference types, function pointers, and member function pointers can be returned. Putting a / before the definition makes it a public function that prohibits assignment to member variables.
 
 `int f(int x)`
