@@ -1,5 +1,3 @@
-# Basic Data
-
 <html>
 <body>
 <!--StartFragment-->
