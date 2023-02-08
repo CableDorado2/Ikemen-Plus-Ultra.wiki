@@ -1,14 +1,25 @@
 # Definition
 
-&Class
-{
-  ^/char name;
-  new() // takes no arguments
-  {
+`&Class`
+
+`{`
+
+`  ^/char name;`
+
+`  new() // takes no arguments`
+
+`  {`
+
     `name = "name";
-  }
-  public ^/char getName()
-  {
+
+`  }`
+
+`  public ^/char getName()`
+
+`  {`
+
     ret `name;
-  }
-}
+
+`  }`
+
+`}`
