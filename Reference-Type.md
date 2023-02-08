@@ -1,4 +1,4 @@
-# Reference/Coments
+# Reference/Comments
 
 is an array. You can refer to anything referenced by a reference or a list. Prefixing the referenced type name with / makes it read-only.
 
