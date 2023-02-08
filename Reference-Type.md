@@ -8,7 +8,7 @@ is an array. You can refer to anything referenced by a reference or a list. Pref
 
 `a.new(0); // create a new array for 0`
 
-          `// However, an array of length 0 does not have a mutex`
+`          // However, an array of length 0 does not have a mutex`
 
 `ref c = a; // Dynamic type reference. A reference type that points to a reference type cannot be assigned`
 
@@ -18,7 +18,7 @@ is an array. You can refer to anything referenced by a reference or a list. Pref
 
 `c.cast(a=); // Cast to static type. cannot operate on dynamic type`
 
-            `// return false if the cast failed`
+`            // return false if the cast failed`
 
 # List
 
@@ -38,6 +38,6 @@ An array that can be appended. You can refer to anything referenced in the list.
 
 `%int b = a; // refers to the same thing as a`
 
-            `// However, assigning a list of length 0 has the same meaning as b.new(0)`
+`            // However, assigning a list of length 0 has the same meaning as b.new(0)`
 
-`list c = a; // dynamic type list. Usage is the same as dynamic type reference``
+`list c = a; // dynamic type list. Usage is the same as dynamic type reference`
