@@ -44,7 +44,18 @@ Condition ? Expression 1 : Expression 2 | Evaluates expression 1 if the conditio
 
 Symbol | Description
 -- | --
-?? | ??
+= | Assign the right value.
+**= | Assigns the left value to the power of the right value.
+*= | Assign the product of the left and right values.
+/= | Assigns the quotient of the left and right values.
+%= | Substitutes the remainder of the left and right values.
++= | Assigns the sum of the left and right values.
+-= | Substitute the difference between the left and right values.
+<<= | Assigns the value obtained by shifting the left value by the amount of the right value to the left.
+">>=" | Assigns the value obtained by right-bit-shifting the left value by the amount of the right value.
+&= | Assigns the AND of the left and right values.
+^= | XOR the left and right values.
+"|=" | Assigns the OR of the left and right values.
 
 # Concatenation operator (left associative)
 
