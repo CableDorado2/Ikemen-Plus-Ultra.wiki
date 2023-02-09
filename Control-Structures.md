@@ -155,3 +155,27 @@ Exit the block.
 `while a != 0:`
 
 `}`
+
+# Lock
+
+The inside of the lock block becomes a critical section due to the mutex of the specified reference type variable. You can specify multiple reference type variables by separating them with ,.
+
+`^int a.new(1);`
+
+`lock(a){`
+
+`  a.new(0); // Even if you dereference here, until you exit the block`
+
+`            // keep the original reference`
+
+`}`
+
+# Wait
+
+Waits for the thread to terminate or for the reference type variable's mutex to be released. You can specify multiple variables by separating them with ,.
+
+`void f(){}`
+
+`thread!f? t..();`
+
+`wait(t); // wait for the thread to finish`
