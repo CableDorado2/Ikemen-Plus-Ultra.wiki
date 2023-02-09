@@ -32,8 +32,8 @@ $ | Makes the value on the right the value of the expression.
 
 Symbol | Description
 -- | --
-* | Multiply numbers.
-/ | Divide numbers.
+"*" | Multiply numbers.
+"/" | Divide numbers.
 % | Takes the remainder of integer division.
 "+" | Add numbers.
 "-" | Subtract numbers.
