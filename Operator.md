@@ -11,10 +11,15 @@ Symbol | Description
 
 Symbol | Description
 -- | --
-+ | Leaves its value as an integer.
-- | Reverses the sign of a signed integer. Take two's complement for unsigned integers.
+"+" | Leaves its value as an integer.
+"-" | Reverses the sign of a signed integer. Take two's complement for unsigned integers.
 ! | Find the NOT of a bool value and an integer.
-
+"#" | Finds the absolute value of a number. For reference types, find the length.
+++ | Increment an integer. The value of the expression is the value after incrementing.
+-- | Decrement an integer. The value of the expression is the value after decrementing.
+!! | Inverts its own bool value and assigns it. The value of the expression is the value after inversion.
+' ' | Convert the value to a string.
+( _type_ ) | do the cast.
 
 # Binary operators (right associative)
 
