@@ -1,0 +1,48 @@
+# Postfix
+
+Symbol | Description
+-- | --
+++ | Increment an integer. The value of the expression is the value before the increment.
+-- | Decrement an integer. The value of the expression is the value before decrementing.
+!! | Inverts its own bool value and assigns it. The value of the expression is the value before inversion.
+(: argument :) | Make a call to a function pointer.
+
+# Prefix
+
+Symbol | Description
+-- | --
++ | Leaves its value as an integer.
+- | Reverses the sign of a signed integer. Take two's complement for unsigned integers.
+! | Find the NOT of a bool value and an integer.
+
+
+# Binary operators (right associative)
+
+Symbol | Description
+-- | --
+$ | Makes the value on the right the value of the expression.
+** | Exponential calculation of floating point numbers.
+
+# Binary operators (left associative)
+
+Symbol | Description
+-- | --
+?? | ??
+
+# Ternary
+
+Symbol | Description
+-- | --
+Condition ? Expression 1 : Expression 2 | Evaluates expression 1 if the condition is true, and evaluates expression 2 otherwise.
+
+# Assignment operator (right associative)
+
+Symbol | Description
+-- | --
+?? | ??
+
+# Concatenation operator (left associative)
+
+Symbol | Description
+-- | --
+.= | Concatenate the right value to the end of the list.
