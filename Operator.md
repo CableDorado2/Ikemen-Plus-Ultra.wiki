@@ -38,17 +38,16 @@ Symbol | Description
 "+" | Add numbers.
 "-" | Subtract numbers.
 << | Performs a left bit shift of an integer.
->> | Performs a right bit shift of an integer.
+">>" | Performs a right bit shift of an integer.
 < | Finds if the left value is less than the right value.
 <= | Determines whether the left value is less than or equal to the right value.
-> | Determines if the left value is greater than the right value.
->= | Determines if the left value is greater than or equal to the right value.
+">" | Determines if the left value is greater than the right value.
+">=" | Determines if the left value is greater than or equal to the right value.
 == | Determines if the left and right values ​​are equal. For reference types, it asks if the referencing objects are on the same array.
 != | Determines if the left and right values ​​are outliers. For reference types, it asks if the referencing is on a different array.
 & | Takes the AND of two integers or bool values.
 ^ | Takes the XOR of two integers or bool values.
 && | Takes a logical AND (short-circuit evaluation).
-?? | ??
 
 # Ternary
 
