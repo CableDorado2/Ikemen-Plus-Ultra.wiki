@@ -1,4 +1,4 @@
-#If
+# If
 
 Executes the following statement or block if the condition is met. else is not allowed.
 
@@ -12,7 +12,7 @@ Executes the following statement or block if the condition is met. else is not a
 
 `}`
 
-#Branches
+# Branches
 
 Executes where the condition is met first.
 
@@ -62,7 +62,7 @@ Executes where the condition is met first.
 
 `}`
 
-#Switches
+# Switches
 
 Executes constant expressions with the same value.
 
@@ -84,7 +84,7 @@ Executes constant expressions with the same value.
 
 `}`
 
-#Loop
+# Loop
 
 `As long as the condition is satisfied, return to do: and repeat.`
 
@@ -110,7 +110,7 @@ Executes constant expressions with the same value.
 
 `}`
 
-#Breaks
+# Breaks
 
 Exit the block.
 
