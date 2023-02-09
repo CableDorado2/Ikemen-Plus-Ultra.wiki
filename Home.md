@@ -4,4 +4,4 @@ This is a translated version of the original _**supersuehiro**_ Japan language d
 
 Refer to Elecbyte's [mugen 1.1 docs](http://www.elecbyte.com/mugendocs-11b1/mugen.html) for documentation of old features.
 
-[![Alt text](https://i.ytimg.com/vi/pPL9SF8ZjZQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=j2VIMyAp624)
+![Alt text](https://i.postimg.cc/Kj2bZDnK/Ikemen-Plus-Ultra-Title-Screen.png)
